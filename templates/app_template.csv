@@ -1,0 +1,5 @@
+app_id,name,type,cpu_demand,ram_demand,storage_demand,criticality,status
+APP-001,User Database,database,4,8,100,critical,running
+APP-002,ML Model Training,ml_training,8,16,50,business,running
+APP-003,Data Processing,batch_job,2,4,200,non-critical,stopped
+APP-004,API Gateway,api,1,2,20,critical,running

@@ -1,0 +1,4 @@
+server_id,name,type,cpu_total,cpu_used,ram_total,ram_used,storage_total,storage_used,network_bandwidth,status
+SRV-001,Web Server Main,physical,16,8,32,16,1000,250,10,online
+SRV-002,Database Cluster,virtual,8,6,16,12,500,400,5,online
+SRV-003,Backup Server,physical,4,1,8,2,2000,1500,1,online
